@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Sitemap will be added when domain is configured
+# Sitemap: https://placapro.com/sitemap.xml
